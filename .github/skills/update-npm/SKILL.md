@@ -26,7 +26,7 @@ Use this skill to update every dependency declared in `package.json`, validate t
 ## 3. Validate build and served pages
 
 - Run the repository's build script (`npm run build`).
-- Start the production preview using the project's preview script (for this project: `npm run preview -- --host 127.0.0.1 --port 4321`). Confirm it starts successfully and use HTTP requests to verify successful responses for `/`, `/blog/`, `/chi-sono/`, and `/rss.xml`, plus any other important routes identified from the built output.
+- Start the local Cloudflare preview using the project's preview script (for this project: `npm run preview -- -- --host 127.0.0.1 --port 4321`, which runs `cf dev`). Confirm it starts successfully and use HTTP requests to verify successful responses for `/`, `/blog/`, `/chi-sono/`, and `/rss.xml`, plus any other important routes identified from the built output.
 - Stop the preview process you started after checking the pages. Do not terminate unrelated processes.
 - If the build, preview, or page checks fail, investigate and fix issues caused by the dependency updates. Do not create a PR with unresolved failures; report any confirmed pre-existing failure separately.
 
