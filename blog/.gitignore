@@ -25,6 +25,9 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
+# cloudflare files
+.cloudflare
+
 # wrangler files
 .wrangler
 .dev.vars*
